@@ -1,0 +1,125 @@
+/* ==========================================================================
+   SITE CUSTOMIZATIONS
+   Fonts, shared page styles, and the GAPS Lab mark.
+   ========================================================================== */
+
+/* Crimson Pro (SIL Open Font License), self-hosted, Latin subset */
+@font-face {
+  font-family: "Crimson Pro";
+  font-style: normal;
+  font-weight: 200 900;
+  font-display: swap;
+  src: url("/assets/fonts/CrimsonPro-latin.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Crimson Pro";
+  font-style: italic;
+  font-weight: 200 900;
+  font-display: swap;
+  src: url("/assets/fonts/CrimsonPro-italic-latin.woff2") format("woff2");
+}
+
+/* Nudge nav and sidebar up a touch to match the serif body. */
+.masthead__inner-wrap {
+  font-size: 1.05rem;
+}
+
+.sidebar {
+  font-size: 1.25rem;
+}
+
+/* Page text */
+.page__content,
+.archive {
+  font-size: 1.05rem;
+}
+
+.page__footer-copyright {
+  font-size: 0.85rem;
+}
+
+.page__title,
+.page__content h1,
+.page__content h2,
+.page__content h3,
+.archive > h2,
+.archive > h3,
+.author__name {
+  font-weight: 600;
+  letter-spacing: -0.005em;
+}
+
+/* Headings: one accent-colored rule, used on every page */
+.page__content h2,
+.archive > h2 {
+  margin-top: 1.75em;
+  padding-bottom: 0.3em;
+  border-bottom: 2px solid var(--global-base-color);
+  font-size: 1.4em;
+}
+
+.page__content h3,
+.archive > h3 {
+  margin: 1.5em 0 0.5em;
+  font-size: 1.1em;
+  opacity: 0.9;
+}
+
+/* Publication list */
+.list__item {
+  margin: 0 -0.75em;
+  padding: 1em 0.75em 1.1em;
+  border-bottom: 1px solid rgba(128, 128, 128, 0.18);
+  border-radius: 4px;
+  transition: background-color 0.15s ease;
+
+  &:hover {
+    background-color: rgba(128, 128, 128, 0.07);
+  }
+
+  &:last-child {
+    border-bottom: 0;
+  }
+}
+
+.archive__item-title {
+  margin-top: 0 !important;
+  margin-bottom: 0.3em !important;
+  font-size: 1.05em;
+  line-height: 1.4;
+}
+
+.pub-cite {
+  margin: 0.15em 0 !important;
+  font-size: 0.9em;
+  opacity: 0.85;
+}
+
+.pub-links {
+  margin: 0.35em 0 0 !important;
+  font-size: 0.85em;
+}
+
+/* GAPS Lab mark: 3x3 grid, center square in the accent color */
+.gaps-logo {
+  display: block;
+  width: 64px;
+  height: 64px;
+  margin: 0 0 1.25rem;
+
+  rect {
+    fill: none;
+    stroke: var(--global-dark-border-color);
+    stroke-width: 1.5;
+  }
+
+  rect.hl {
+    fill: var(--global-base-color);
+    stroke: var(--global-base-color);
+  }
+
+  & + h2 {
+    margin-top: 0;
+  }
+}

@@ -14,57 +14,6 @@ selected_preprints:
 
 {% include base_path %}
 
-<style>
-  .pub-intro {
-    margin: 0 0 2em;
-    padding: 1em 1.25em;
-    border-left: 3px solid #52adc8;
-    background: rgba(82, 173, 200, 0.07);
-    border-radius: 0 4px 4px 0;
-    font-size: 0.95em;
-  }
-  .pub-intro a { font-weight: 600; }
-
-  .page__content h2 {
-    margin-top: 1.75em;
-    padding-bottom: 0.3em;
-    border-bottom: 2px solid #52adc8;
-    font-size: 1.4em;
-  }
-
-  .page__content h3 {
-    margin: 1.5em 0 0.5em;
-    font-size: 1.1em;
-    opacity: 0.9;
-  }
-
-  .list__item {
-    padding: 1em 0 1.1em;
-    border-bottom: 1px solid rgba(128, 128, 128, 0.18);
-    transition: padding-left 0.15s ease;
-  }
-  .list__item:hover { padding-left: 0.4em; }
-  .list__item:last-child { border-bottom: 0; }
-
-  .archive__item-title {
-    margin-top: 0 !important;
-    margin-bottom: 0.3em !important;
-    font-size: 1.05em;
-    line-height: 1.4;
-  }
-
-  .pub-cite {
-    margin: 0.15em 0 !important;
-    font-size: 0.9em;
-    opacity: 0.85;
-  }
-  .pub-links {
-    margin: 0.35em 0 0 !important;
-    font-size: 0.85em;
-  }
-</style>
-
-
 <h2>Selected Papers</h2>
 {% for slug in page.selected %}
 {% for post in site.publications %}

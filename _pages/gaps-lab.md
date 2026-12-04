@@ -3,83 +3,41 @@ layout: single
 title: "GAPS Lab"
 permalink: /gaps-lab/
 author_profile: true
+hide_title: true
 ---
 
-<svg width="70" height="70" viewBox="0 0 90 90" style="margin-bottom: 1.5rem;" xmlns="http://www.w3.org/2000/svg">
-  <!-- 3x3 grid with one square highlighted in Columbia blue -->
-  <!-- Grid squares -->
-  <rect x="10" y="10" width="20" height="20" fill="none" stroke="#E5E5E5" stroke-width="1.5"/>
-  <rect x="35" y="10" width="20" height="20" fill="none" stroke="#E5E5E5" stroke-width="1.5"/>
-  <rect x="60" y="10" width="20" height="20" fill="none" stroke="#E5E5E5" stroke-width="1.5"/>
-  
-  <rect x="10" y="35" width="20" height="20" fill="none" stroke="#E5E5E5" stroke-width="1.5"/>
-  <rect x="35" y="35" width="20" height="20" fill="#4B9CD3" stroke="#4B9CD3" stroke-width="1.5"/>
-  <rect x="60" y="35" width="20" height="20" fill="none" stroke="#E5E5E5" stroke-width="1.5"/>
-  
-  <rect x="10" y="60" width="20" height="20" fill="none" stroke="#E5E5E5" stroke-width="1.5"/>
-  <rect x="35" y="60" width="20" height="20" fill="none" stroke="#E5E5E5" stroke-width="1.5"/>
-  <rect x="60" y="60" width="20" height="20" fill="none" stroke="#E5E5E5" stroke-width="1.5"/>
+<svg class="gaps-logo" viewBox="9 9 72 72" role="img" aria-label="GAPS Lab logo" xmlns="http://www.w3.org/2000/svg">
+  <rect x="10" y="10" width="20" height="20"/><rect x="35" y="10" width="20" height="20"/><rect x="60" y="10" width="20" height="20"/>
+  <rect x="10" y="35" width="20" height="20"/><rect class="hl" x="35" y="35" width="20" height="20"/><rect x="60" y="35" width="20" height="20"/>
+  <rect x="10" y="60" width="20" height="20"/><rect x="35" y="60" width="20" height="20"/><rect x="60" y="60" width="20" height="20"/>
 </svg>
 
-## GAPS Lab
+## GAPS Lab: **Grounding AI Policy in Social Systems**
 
-**Governance, Audits, and Platform Systems**
-
-We study gaps in algorithmic systems, governance, and accountability, developing tools and policy interventions to address them.
-
----
-
-## About
-
-The GAPS Lab is an interdisciplinary research group focused on understanding and addressing the misalignment between how algorithmic systems are designed, deployed, and governed—and how they should be designed and governed to promote democratic values, protect civil liberties, and enable meaningful accountability.
-
-Our work combines technical auditing, legal analysis, and HCI research to develop both empirical understanding and practical tools for improving platform governance and tech policy.
-
----
+The GAPS Lab studies the gaps between how AI systems work in practice and how they are governed. We combine AI auditing, legal analysis, and HCI research to understand how platforms and AI systems affect people, and we build tools and policy interventions that make these systems more accountable.
 
 ## Research Areas
 
-We work across several interconnected areas:
+- **AI auditing**: Developing methods to evaluate how platforms make consequential decisions about content, recommendations, and access.
+- **Technology and democracy**: Examining how platform design shapes democratic life, including speech, political participation, and the information ecosystem.
+- **Technology policy**: Designing tools and frameworks that make meaningful accountability for AI systems possible.
 
-- **Algorithmic auditing** — Developing methods to audit and evaluate how platforms make consequential decisions about content, recommendations, and access.
-- **Platform governance** — Analyzing how platforms make policy decisions and how those decisions affect users, researchers, and public discourse.
-- **Technology and democracy** — Examining the relationship between platform design choices and democratic outcomes, including speech, political participation, and information ecosystems.
-- **AI and accountability** — Developing tools and frameworks to enable meaningful accountability in AI systems and algorithmic decision-making.
+## Working With the GAPS Lab
 
----
+I am recruiting undergraduate and graduate students.
 
-## Working With Us
+I work primarily with **Barnard College and Columbia University undergraduates** and **Columbia master's and law students**. I am not currently accepting PhD students, but I am happy to talk with Columbia PhD students about collaboration or mentorship.
 
-We are recruiting graduate students, undergraduates, and master's students who are interested in technology, governance, policy, and research at the intersection of these areas.
+During the academic year, most students work **for course credit**, and **paid positions are available for graduate students**. Summer positions are typically **paid and full-time**.
 
-### Who we work with
+### I'm always interested in speaking with students who are:
 
-We primarily collaborate with **Barnard College and Columbia University undergraduates** and **Columbia master's students**. We also welcome external researchers with their own funding or fellowship support.
-
-### Structure and timing
-
-During the academic year, most students work with us **for course credit** (typically through independent study), though we may also have a limited number of **paid research assistant positions** depending on project needs and funding availability. Over the summer, positions are typically **paid and full-time**.
-
-### What we value
-
-We are looking for students who are:
-- **Curious** about the role of technology in society and governance
+- **Curious** about technology's role in society or AI governance
 - **Thoughtful** about the broader implications of research
-- **Communicative** and willing to engage iteratively
-- **Reliable** and willing to commit sustained effort to projects
+- **Reliable** and ready to commit sustained effort to a project
 
-Prior research experience is not required—what matters is genuine interest, willingness to learn, and serious engagement.
-
----
+No prior research experience is required. What matters is genuine interest, willingness to learn, and serious engagement.
 
 ## How to Get Involved
 
-If you are a Barnard or Columbia student interested in working with the lab, please reach out to **XXX@barnard.edu** with a brief message about yourself and your interests. 
-
-For more details on working with Emma and expectations around mentorship and feedback, see the [FAQ](/faq/).
-
----
-
-## Contact
-
-For general inquiries about the lab, collaboration, or speaking requests, please contact **XXX@barnard.edu**.
+If you are a Barnard or Columbia student interested in joining the lab, please fill out [this Google form](https://forms.gle/VCR46VNmi4ZPL43Q8). I review responses throughout the semester as new opportunities come up.
