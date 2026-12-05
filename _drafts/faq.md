@@ -1,8 +1,7 @@
 ---
 layout: single
 title: "FAQ"
-permalink: /faq/
-published: false # archived; remove this line to bring the page back
+published: false # archived; move back to _pages and remove this line to restore
 author_profile: true
 ---
 
